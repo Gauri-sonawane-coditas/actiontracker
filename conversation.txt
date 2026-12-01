@@ -1,0 +1,26 @@
+Prompt 1:
+we are jandling this edge case right
+
+Edge cases the tool must handl
+Duplicate items repeated across several meetings.
+Items with no owner or no da
+Two people with the same first name.
+Malformed notes (skip them and report, don't crash)
+
+Prompt 2:
+i want to test 4 th and see the draft in my gmail
+
+Edge cases the tool must handl
+Duplicate items repeated across several meetings.
+Items with no owner or no da
+Two people with the same first name.
+Malformed notes (skip them and report, don't crash)
+
+Prompt 3:
+it means this skill is working and created right
+
+Prompt 4:
+create conversation.txt /export command and push it
+
+Prompt 5:
+in main branch only conversation.txt should be pushed all prompts that i have written
